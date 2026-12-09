@@ -1,0 +1,24 @@
+
+[
+  {
+    "name": "positive numbers",
+    "input": "5 3\n",
+    "expected": "8"
+  },
+  {
+    "name": "negative numbers",
+    "input": "-5 -3\n",
+    "expected": "-8"
+  },
+  {
+    "name": "zero values",
+    "input": "0 0\n",
+    "expected": "0"
+  },
+  {
+    "name": "mixed numbers",
+    "input": "-10 15\n",
+    "expected": "5"
+  }
+]
+
